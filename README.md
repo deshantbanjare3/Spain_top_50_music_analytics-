@@ -7,7 +7,7 @@
 
 An interactive **Streamlit analytics dashboard** built to analyze **content maturity, release lifecycle, playlist rotation, and historical snapshot trends** for **Spain's Top 50 Songs** (May 2024 – November 2025).
 
-> **Project Context:** Developed as an end-to-end music intelligence case study for **Atlantic Recording Corporation** (Unified Mentor Internship) to evaluate song survival, playlist churn, explicit vs. clean performance, and single vs. album release strategies in the Spanish music market.
+> **Project Context:** Developed an end-to-end music intelligence case study for **Atlantic Recording Corporation** (Unified Mentor Internship) to evaluate song survival, playlist churn, explicit vs. clean performance, and single vs. album release strategies in the Spanish music market.
 
 ---
 
