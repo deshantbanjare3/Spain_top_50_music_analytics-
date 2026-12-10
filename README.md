@@ -5,6 +5,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive_Charts-3F4F75?logo=plotly&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
 [![Live App](https://img.shields.io/badge/Live_Demo-Open_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://qxuwvx8fzgr3jycqpvausk.streamlit.app/)
+
 An interactive **Streamlit analytics dashboard** built to analyze **content maturity, release lifecycle, playlist rotation, and historical snapshot trends** for **Spain's Top 50 Songs** (May 2024 – November 2025).
 
 > **Project Context:** Developed an end-to-end music intelligence case study for **Atlantic Recording Corporation** (Unified Mentor Internship) to evaluate song survival, playlist churn, explicit vs. clean performance, and single vs. album release strategies in the Spanish music market.
