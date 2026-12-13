@@ -1,9 +1,6 @@
 # 🎵 Content Maturity, Release Lifecycle & Playlist Rotation Analysis of Spain Top 50 Songs
 
-![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-Interactive_Charts-3F4F75?logo=plotly&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
 [![Live App](https://img.shields.io/badge/Live_Demo-Open_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://qxuwvx8fzgr3jycqpvausk.streamlit.app/)
 
 **Client / Organization:** Atlantic Recording Corporation  
